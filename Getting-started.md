@@ -1,12 +1,3 @@
-## Table of contents
-* Getting started
-  * [With Composer](#with-composer)
-  * [Without Composer](#without-composer)
-* Getting data into a ResultSet
-  * [Getting an instance statically](#getting-an-instance-statically)
-  * [Creating a new instance](#Creating-a-new-instance)
-
-## Getting started
 ### With Composer
 ```bash
 $ composer require barnabynorman/result-set
