@@ -14,6 +14,6 @@ The ResultSet is a php ArrayObject at heart, with a bunch of methods to filter /
   * [Getting an instance statically](#getting-an-instance-statically)
   * [Creating a new instance](#Creating-a-new-instance)
 * Limiting results
- * [Limit](https://github.com/barnabynorman/result-set/wiki/limiting-results#limit) To limit the number of results returned
- * [Between](https://github.com/barnabynorman/result-set/wiki/limiting-results#between) To get a range of items between two indexes
- * [First](https://github.com/barnabynorman/result-set/wiki/limiting-results#first) Returns the first item in the ResultSet
+  * [Limit](https://github.com/barnabynorman/result-set/wiki/limiting-results#limit) To limit the number of results returned
+  * [Between](https://github.com/barnabynorman/result-set/wiki/limiting-results#between) To get a range of items between two indexes
+  * [First](https://github.com/barnabynorman/result-set/wiki/limiting-results#first) Returns the first item in the ResultSet
