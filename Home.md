@@ -8,8 +8,8 @@ The ResultSet is a php ArrayObject at heart, with a bunch of methods to filter /
 
 ## Table of contents
 * [Getting started](https://github.com/barnabynorman/result-set/wiki/getting-started)
-  * [With Composer](#with-composer)
-  * [Without Composer](#without-composer)
+ * [With Composer](#with-composer)
+ * [Without Composer](#without-composer)
 * Populating a ResultSet
   * [Getting an instance statically](https://github.com/barnabynorman/result-set/wiki/populating-a-resultset#getting-an-instance-statically)
   * [Creating a new instance](https://github.com/barnabynorman/result-set/wiki/populating-a-resultset#Creating-a-new-instance)
