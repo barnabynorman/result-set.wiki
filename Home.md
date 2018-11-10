@@ -8,15 +8,15 @@ The ResultSet is a php ArrayObject at heart, with a bunch of methods to filter /
 
 ## Table of contents
 * 1.0 Getting started
- * [With Composer](https://github.com/barnabynorman/result-set/wiki/getting-started#with-composer)
- * [Without Composer](https://github.com/barnabynorman/result-set/wiki/getting-started#without-composer)
+ * 1.1 [With Composer](https://github.com/barnabynorman/result-set/wiki/getting-started#1.1-with-composer)
+ * 1.2 [Without Composer](https://github.com/barnabynorman/result-set/wiki/getting-started#1.2-without-composer)
 * 2.0 Populating a resultSet
-  * [Getting an instance statically](https://github.com/barnabynorman/result-set/wiki/populating-a-resultset#getting-an-instance-statically)
-  * [Creating a new instance](https://github.com/barnabynorman/result-set/wiki/populating-a-resultset#Creating-a-new-instance)
+  * 2.1 [Getting an instance statically](https://github.com/barnabynorman/result-set/wiki/populating-a-resultset#2.1-getting-an-instance-statically)
+  * 2.2 [Creating a new instance](https://github.com/barnabynorman/result-set/wiki/populating-a-resultset#2.2-Creating-a-new-instance)
 * 3.0 Limiting results
-  * [Limit](https://github.com/barnabynorman/result-set/wiki/limiting-results#limit) To limit the number of results returned
-  * [Between](https://github.com/barnabynorman/result-set/wiki/limiting-results#between) To get a range of items between two indexes
-  * [First](https://github.com/barnabynorman/result-set/wiki/limiting-results#first) Returns the first item in the ResultSet
+  * 3.1 [Limit](https://github.com/barnabynorman/result-set/wiki/3.1-limit)
+  * 3.2 [Between](https://github.com/barnabynorman/result-set/wiki/3.2-between)
+  * 3.3 [First](https://github.com/barnabynorman/result-set/wiki/3.3-first)
 * 4.0 Finding and filtering
   * 4.1 [Where](https://github.com/barnabynorman/result-set/wiki/4.01-where)
   * 4.2 [WhereIn](https://github.com/barnabynorman/result-set/wiki/4.02-whereIn)
