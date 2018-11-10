@@ -12,7 +12,7 @@ The ResultSet is a php ArrayObject at heart, with a bunch of methods to filter /
   * 1.2 [Without Composer](https://github.com/barnabynorman/result-set/wiki/1.-Getting-started#1.2-without-composer)
 * 2.0 Populating a resultSet
   * 2.1 [Getting an instance statically](https://github.com/barnabynorman/result-set/wiki/2.-Populating-a-ResultSet#2.1-getting-an-instance-statically)
-  * 2.2 [Creating a new instance](https://github.com/barnabynorman/result-set/wiki/2.-Populating-a-ResultSet#2.2-Creating-a-new-instance)
+  * 2.2 [Creating a new instance](https://github.com/barnabynorman/result-set/wiki/2.-Populating-a-ResultSet#22-creating-a-new-instance)
 * 3.0 Limiting results
   * 3.1 [Limit](https://github.com/barnabynorman/result-set/wiki/3.1-limit)
   * 3.2 [Between](https://github.com/barnabynorman/result-set/wiki/3.2-between)
