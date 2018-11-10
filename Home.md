@@ -7,17 +7,17 @@ Obviously a ResultSet is not for everybody - there are probably much better ways
 The ResultSet is a php ArrayObject at heart, with a bunch of methods to filter / query and manipulate the data held inside, either as objects or arrays (or both). There are no rockets involved, just plain old simple php that anyone could write, (mainly foreach loops), take a look. Its very simple to use, just create a new object or get an instance using a static method and pass in your data and start using.
 
 ## Table of contents
-* 1. Getting started
+* 1.0 Getting started
  * [With Composer](https://github.com/barnabynorman/result-set/wiki/getting-started#with-composer)
  * [Without Composer](https://github.com/barnabynorman/result-set/wiki/getting-started#without-composer)
-* 2. Populating a resultSet
+* 2.0 Populating a resultSet
   * [Getting an instance statically](https://github.com/barnabynorman/result-set/wiki/populating-a-resultset#getting-an-instance-statically)
   * [Creating a new instance](https://github.com/barnabynorman/result-set/wiki/populating-a-resultset#Creating-a-new-instance)
-* 3. Limiting results
+* 3.0 Limiting results
   * [Limit](https://github.com/barnabynorman/result-set/wiki/limiting-results#limit) To limit the number of results returned
   * [Between](https://github.com/barnabynorman/result-set/wiki/limiting-results#between) To get a range of items between two indexes
   * [First](https://github.com/barnabynorman/result-set/wiki/limiting-results#first) Returns the first item in the ResultSet
-* 4. Finding and filtering
+* 4.0 Finding and filtering
   * 4.1 [Where](https://github.com/barnabynorman/result-set/wiki/4.01-where)
   * 4.2 [WhereIn](https://github.com/barnabynorman/result-set/wiki/4.02-whereIn)
   * 4.3 [WhereOr](https://github.com/barnabynorman/result-set/wiki/4.03-whereOr)
@@ -33,16 +33,16 @@ The ResultSet is a php ArrayObject at heart, with a bunch of methods to filter /
   * 4.13 [Field](https://github.com/barnabynorman/result-set/wiki/4.13-field)
   * 4.14 [Fields](https://github.com/barnabynorman/result-set/wiki/4.14-fields)
   * 4.15 [Unique](https://github.com/barnabynorman/result-set/wiki/4.15-unique)
-* 5. Joining data
+* 5.0 Joining data
   * 5.1 [InnerJoin](https://github.com/barnabynorman/result-set/wiki/5.1-innerJoin)
   * 5.2 [LeftOuterJoin](https://github.com/barnabynorman/result-set/wiki/5.2-leftOuterJoin)
-* 6. Outputting data
+* 6.0 Outputting data
   * 6.1 [OrderBy](https://github.com/barnabynorman/result-set/wiki/6.1-orderBy)
   * 6.2 [GroupBy](https://github.com/barnabynorman/result-set/wiki/6.2-groupBy)
   * 6.3 [GroupByChildField](https://github.com/barnabynorman/result-set/wiki/6.3-groupByChildField)
   * 6.4 [Sort](https://github.com/barnabynorman/result-set/wiki/6.4-sort)
   * 6.5 [ToArray](https://github.com/barnabynorman/result-set/wiki/6.5-toArray)
   * 6.6 [ToJson](https://github.com/barnabynorman/result-set/wiki/6.6-toJson)
-* 7. Operations
+* 7.0 Operations
   * 7.1 [CallMethod](https://github.com/barnabynorman/result-set/wiki/7.1-callMethod)
   * 7.2 [Each](https://github.com/barnabynorman/result-set/wiki/7.2-each)
