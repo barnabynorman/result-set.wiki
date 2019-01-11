@@ -40,6 +40,7 @@ The ResultSet is a php ArrayObject at heart, with a bunch of methods to filter /
 * 5.0 Joining data
   * 5.1 [InnerJoin](https://github.com/barnabynorman/result-set/wiki/5.1-innerJoin)
   * 5.2 [LeftOuterJoin](https://github.com/barnabynorman/result-set/wiki/5.2-leftOuterJoin)
+  * 5.3 [JoinFields](https://github.com/barnabynorman/result-set/wiki/5.3-joinFields)
 * 6.0 Outputting data
   * 6.1 [OrderBy](https://github.com/barnabynorman/result-set/wiki/6.1-orderBy)
   * 6.2 [GroupBy](https://github.com/barnabynorman/result-set/wiki/6.2-groupBy)
